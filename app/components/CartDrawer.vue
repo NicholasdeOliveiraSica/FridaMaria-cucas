@@ -87,7 +87,6 @@
               <label class="block text-[11px] font-bold text-stone-600 uppercase mb-1">Pagamento</label>
               <select v-model="customer.payment" class="w-full text-xs p-3 rounded-xl border border-stone-200 bg-white focus:outline-none focus:border-brandGold">
                 <option value="PIX">PIX</option>
-                <option value="Cartão">Cartão</option>
                 <option value="Dinheiro">Dinheiro</option>
               </select>
             </div>
