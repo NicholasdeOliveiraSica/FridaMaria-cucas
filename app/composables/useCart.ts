@@ -13,10 +13,15 @@ export const useCart = () => {
 
   // Track selected size for each product card
   const cardSelectedSizes = useState<Record<string, { size: string; price: number }>>('cardSelectedSizes', () => ({
+    p1: { size: 'Pequena (10x20)', price: 20 },
     p2: { size: 'Pequena (10x20)', price: 20 },
-    p3: { size: '100g', price: 20 },
+    p3: { size: 'Pequena (10x20)', price: 20 },
     p4: { size: 'Pequena (10x20)', price: 20 },
-    p5: { size: 'Pequena (10x20)', price: 20 }
+    p5: { size: 'Pequena (10x20)', price: 20 },
+    p6: { size: 'Pequena (10x20)', price: 20 },
+    p7: { size: 'Pequena (10x20)', price: 20 },
+    p8: { size: 'Pequena (10x20)', price: 20 },
+    p9: { size: 'Pequena (10x20)', price: 20 }
   }))
 
   const toggleCartDrawer = (open?: boolean) => {

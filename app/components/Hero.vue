@@ -45,21 +45,11 @@
           </div>
         </div>
 
-        <!-- Hero Visual Image -->
+        <!-- Hero Visual Image (Circular Seal) -->
         <div class="lg:col-span-6 flex justify-center">
-          <div class="relative max-w-md w-full">
-            <div class="relative bg-white p-3 rounded-3xl border border-stone-200 shadow-xl overflow-hidden group">
-              <img src="/frida-maria-cuca.jpg" alt="Frida Maria Cucas Artesanais" class="w-full h-80 sm:h-96 object-cover rounded-2xl group-hover:scale-105 transition-transform duration-500">
-              
-              <div class="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-md p-4 rounded-2xl border border-stone-200 shadow-lg flex items-center justify-between">
-                <div>
-                  <span class="text-[10px] uppercase font-extrabold text-brandGold tracking-wider block">Receita Especial</span>
-                  <h4 class="font-serif font-bold text-brandDark text-sm">Farofa Amanteigada Crocante</h4>
-                </div>
-                <button @click="quickAdd('Farofa amanteigada crocante', 30, 'Porção 200g', '/frida-maria-cuca.jpg')" class="bg-brandGold hover:bg-amber-700 text-white text-xs font-bold px-3.5 py-2 rounded-xl transition-colors shrink-0 shadow-sm">
-                  + Adicionar R$30
-                </button>
-              </div>
+          <div class="relative max-w-sm sm:max-w-md w-full flex justify-center">
+            <div class="relative bg-white p-3 rounded-full border-4 border-amber-200/90 shadow-2xl overflow-hidden group aspect-square w-full">
+              <img src="/frida-maria-cuca.jpg" alt="Frida Maria Cucas Artesanais" class="w-full h-full object-cover rounded-full group-hover:scale-105 transition-transform duration-500 shadow-inner">
             </div>
           </div>
         </div>
@@ -70,5 +60,5 @@
 </template>
 
 <script setup lang="ts">
-const { toggleCartDrawer, totalCount, quickAdd } = useCart()
+const { toggleCartDrawer, totalCount } = useCart()
 </script>
